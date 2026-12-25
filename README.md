@@ -6,7 +6,6 @@ A full-stack real-time chat application built using the **MERN Stack** and **Soc
 The Real-Time Chat Application is designed to provide a seamless communication experience with instant messaging and collaborative features.
 
 Users can register, log in, manage their profiles, create group conversations, join channels, and exchange messages in real time.
-
 This project demonstrates practical knowledge of full-stack development, WebSocket communication, authentication, database management, and asynchronous event handling.
 ## ✨ Features
 
