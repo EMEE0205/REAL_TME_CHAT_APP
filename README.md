@@ -52,7 +52,6 @@ This project demonstrates practical knowledge of full-stack development, WebSock
 - Message notifications.
 
 ## 🛠️ Tech Stack
-
 | Technology | Purpose |
 |---|---|
 | MongoDB | Database |
