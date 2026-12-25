@@ -150,7 +150,7 @@ Never upload your actual `.env` file or secret keys to GitHub.
 cd server
 npm run dev
 ```
-### Step 6: Run the Frontend
+ Step 6: Run the Frontend
 
 Open another terminal:
 
@@ -161,7 +161,7 @@ npm run dev
 
 Open the local frontend URL displayed in your terminal.
 
-## 🔄 How It Works
+🔄 How It Works
 
 1. Users register and log in using their credentials.
 2. The backend verifies authentication using JWT.
