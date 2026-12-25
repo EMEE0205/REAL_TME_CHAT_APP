@@ -107,7 +107,7 @@ Make sure you have installed:
 - Git
 - Visual Studio Code
 
-### Step 1: Clone the Repository
+ Step 1: Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
@@ -117,21 +117,21 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd Real-Time-Chat-App
 ```
 
-### Step 2: Install Backend Dependencies
+ Step 2: Install Backend Dependencies
 
 ```bash
 cd server
 npm install
 ```
 
-### Step 3: Install Frontend Dependencies
+ Step 3: Install Frontend Dependencies
 
 ```bash
 cd ../client
 npm install
 ```
 
-### Step 4: Configure Environment Variables
+ Step 4: Configure Environment Variables
 
 Create a `.env` file inside the server directory.
 
@@ -144,7 +144,7 @@ CLIENT_URL=http://localhost:5173
 
 Never upload your actual `.env` file or secret keys to GitHub.
 
-### Step 5: Run the Backend
+ Step 5: Run the Backend
 
 ```bash
 cd server
