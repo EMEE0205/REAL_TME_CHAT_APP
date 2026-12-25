@@ -11,7 +11,6 @@ This project demonstrates practical knowledge of full-stack development, WebSock
 - Secure password hashing.
 - Protected routes.
 - User profile management.
-
 ### 2. Real-Time Messaging
 - Instant one-to-one messaging.
 - Real-time message delivery using Socket.IO.
