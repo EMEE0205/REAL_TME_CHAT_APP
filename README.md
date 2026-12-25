@@ -156,7 +156,6 @@ Never upload your actual `.env` file or secret keys to GitHub.
 cd server
 npm run dev
 ```
-
 ### Step 6: Run the Frontend
 
 Open another terminal:
