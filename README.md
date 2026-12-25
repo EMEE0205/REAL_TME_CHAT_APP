@@ -17,7 +17,6 @@ This project demonstrates practical knowledge of full-stack development, WebSock
 - Message history.
 - Message timestamps.
 - Real-time conversation updates.
-
 ### 3. Group Chats
 - Create group conversations.
 - Add and remove group members.
