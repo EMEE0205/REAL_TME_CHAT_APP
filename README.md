@@ -4,51 +4,54 @@ A full-stack real-time chat application built using the **MERN Stack** and **Soc
 The Real-Time Chat Application is designed to provide a seamless communication experience with instant messaging and collaborative features.
 Users can register, log in, manage their profiles, create group conversations, join channels, and exchange messages in real time.
 This project demonstrates practical knowledge of full-stack development, WebSocket communication, authentication, database management, and asynchronous event handling.
-## ✨ Features
-### 1. User Authentication
+
+ ✨ Features
+ 1. User Authentication
 - User registration and login.
 - JWT-based authentication.
 - Secure password hashing.
 - Protected routes.
 - User profile management.
-### 2. Real-Time Messaging
+
+ 2. Real-Time Messaging
 - Instant one-to-one messaging.
 - Real-time message delivery using Socket.IO.
 - Message history.
 - Message timestamps.
 - Real-time conversation updates.
-### 3. Group Chats
+
+ 3. Group Chats
 - Create group conversations.
 - Add and remove group members.
 - Group messaging.
 - Group information management.
 
-### 4. Channel Management
+ 4. Channel Management
 - Create public or private channels.
 - Join and leave channels.
 - Channel-based communication.
 - Share messages with channel members.
 
-### 5. File Sharing
+ 5. File Sharing
 - Upload and share files.
 - Support for images and documents.
 - Display shared files in conversations.
 - File type and size validation.
 
-### 6. Real-Time Activity Indicators
+ 6. Real-Time Activity Indicators
 - Online and offline user status.
 - Typing indicators.
 - Real-time user presence.
 - Last-seen information.
 
-### 7. User Interface
+ 7. User Interface
 - Responsive design.
 - User-friendly chat interface.
 - Conversation list.
 - Private and group chat views.
 - Message notifications.
 
-## 🛠️ Tech Stack
+ 🛠️ Tech Stack
 | Technology | Purpose |
 |---|---|
 | MongoDB | Database |
@@ -61,7 +64,7 @@ This project demonstrates practical knowledge of full-stack development, WebSock
 | Multer | File upload handling |
 | CSS / Tailwind CSS | UI styling |
 
-## 🏗️ Project Architecture
+ 🏗️ Project Architecture
 
 ```text
 Real-Time-Chat-App/
@@ -94,7 +97,7 @@ Real-Time-Chat-App/
 
 ## ⚙️ Installation and Setup
 
-### Prerequisites
+ Prerequisites
 
 Make sure you have installed:
 
