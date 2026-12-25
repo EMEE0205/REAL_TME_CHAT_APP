@@ -95,7 +95,7 @@ Real-Time-Chat-App/
 └── package.json
 ```
 
-## ⚙️ Installation and Setup
+ ⚙️ Installation and Setup
 
  Prerequisites
 
